@@ -1,0 +1,351 @@
+{
+  "name": "beautiful-html-templates",
+  "description": "Beautiful HTML slide templates library — 34 reusable HTML slide templates designed for AI coding agents to produce beautiful presentations automatically. Covers editorial, retro, brutalism, Japanese, playful, and professional styles.",
+  "version": "1.0.0",
+  "owner": {
+    "name": "taohuayuan21bc",
+    "email": ""
+  },
+  "plugins": [
+    {
+      "name": "soft-editorial",
+      "source": "./templates/soft-editorial",
+      "description": "Warm paper texture, serif fonts, sage/blush/lemon color palette. Literary elegance.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["editorial", "literary", "warm", "serif", "elegant"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "editorial-forest",
+      "source": "./templates/editorial-forest",
+      "description": "Forest green, dusty pink, warm cream. Source Serif 4 font. Quarterly review style.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["editorial", "forest", "nature", "serif", "quarterly"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "pin-and-paper",
+      "source": "./templates/pin-and-paper",
+      "description": "Yellow paper, safety pin illustrations, ink-blue handwriting style.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["paper", "handwriting", "craft", "warm", "vintage"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "sakura-chroma",
+      "source": "./templates/sakura-chroma",
+      "description": "Japanese retro cassette packaging aesthetic, cream paper, rainbow diagonal stripes. 80s vibes.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["japanese", "retro", "cassette", "rainbow", "80s"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "stencil-tablet",
+      "source": "./templates/stencil-tablet",
+      "description": "Bone-colored paper, stencil-cut titles, six-color earth palette. Archival feel.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["stencil", "archival", "earth-tone", "vintage"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "cobalt-grid",
+      "source": "./templates/cobalt-grid",
+      "description": "Electric cobalt blue italic serif on grid paper canvas. Pixel glitch decorations. Modernist.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["cobalt", "grid", "modernist", "glitch", "blue"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "vellum",
+      "source": "./templates/vellum",
+      "description": "Deep navy canvas, warm yellow italic serif. Scholar aesthetic with bilingual EN/CN support.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["scholar", "navy", "academic", "bilingual", "classic"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "emerald-editorial",
+      "source": "./templates/emerald-editorial",
+      "description": "Magazine cover business style. Emerald green + navy blue. Double-line masthead. Bodoni font.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["emerald", "magazine", "business", "bodoni", "luxury"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "neo-grid-bold",
+      "source": "./templates/neo-grid-bold",
+      "description": "Editorial neo-brutalism. Neon yellow accents. Confident graphic design.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["brutalism", "neon", "bold", "editorial", "graphic"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "editorial-tri-tone",
+      "source": "./templates/editorial-tri-tone",
+      "description": "Three-color editorial system: dusty pink, mustard cream, deep burgundy. Bricolage + Instrument Serif.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["tri-tone", "editorial", "burgundy", "pink", "typography"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "creative-mode",
+      "source": "./templates/creative-mode",
+      "description": "Cream paper canvas with multi-color accents (green, pink, orange, yellow). Archivo Black. Design-led.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["creative", "colorful", "bold", "design", "playful"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "monochrome",
+      "source": "./templates/monochrome",
+      "description": "Ivory ledger paper, all black typography. Completely achromatic. Literary style. Bilingual EN/CN.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["monochrome", "black-white", "literary", "minimal", "bilingual"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "peoples-platform",
+      "source": "./templates/peoples-platform",
+      "description": "Protest poster style. Blue, orange, red. Alfa Slab font. Bold activist aesthetic.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["protest", "poster", "activist", "bold", "political"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "pink-script",
+      "source": "./templates/pink-script",
+      "description": "Black canvas, hot pink accents. Late-night editorial luxury. Dark mode.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["dark", "pink", "luxury", "editorial", "night"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "8-bit-orbit",
+      "source": "./templates/8-bit-orbit",
+      "description": "Pixel art neon arcade aesthetic. Cyberpunk vibes. Dark theme.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["pixel", "arcade", "neon", "cyberpunk", "retro", "game"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "block-frame",
+      "source": "./templates/block-frame",
+      "description": "Neo-brutalism with pastel neon color blocks and thick black borders.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["brutalism", "pastel", "neon", "blocks", "bold"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "blue-professional",
+      "source": "./templates/blue-professional",
+      "description": "Rice paper background, electric cobalt blue accents. Modern professional style.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["professional", "blue", "business", "modern", "clean"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "bold-poster",
+      "source": "./templates/bold-poster",
+      "description": "Editorial poster aesthetic. Fire red monochrome. Giant display typography.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["poster", "bold", "red", "display", "typography"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "broadside",
+      "source": "./templates/broadside",
+      "description": "Dark editorial canvas, flame orange accents. Bilingual EN/CN typography.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["dark", "editorial", "orange", "bilingual", "broadside"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "capsule",
+      "source": "./templates/capsule",
+      "description": "Modular capsule cards. Warm bone color. Pastel pop colors. Y2K aesthetic.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["capsule", "cards", "Y2K", "pastel", "modular"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "cartesian",
+      "source": "./templates/cartesian",
+      "description": "Warm neutral tones. Classic Playfair serif. Quiet elegance.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["classic", "serif", "neutral", "elegant", "quiet"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "coral",
+      "source": "./templates/coral",
+      "description": "Cream + coral. Oversized Bebas Neue font. Magazine style.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["coral", "magazine", "bold", "cream", "fashion"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "daisy-days",
+      "source": "./templates/daisy-days",
+      "description": "Hand-drawn daisies, stars, and rainbows. Friendly and warm. Cheerful pastels.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["daisy", "hand-drawn", "cheerful", "pastel", "warm"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "grove",
+      "source": "./templates/grove",
+      "description": "Forest green canvas, cream type, classical serif. Rust accents. Bilingual EN/CN.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["forest", "green", "classical", "serif", "bilingual"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "long-table",
+      "source": "./templates/long-table",
+      "description": "Warm cream and rust red. Dinner club aesthetic. Modern editorial.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["dinner", "rust", "warm", "editorial", "club"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "mat",
+      "source": "./templates/mat",
+      "description": "Deep sage green. Bone paper + burnt orange. Mid-century modern. Bilingual EN/CN.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["sage", "mid-century", "modern", "orange", "bilingual"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "playful",
+      "source": "./templates/playful",
+      "description": "Sunny warm peach background. Syne display font. Indie-friendly.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["playful", "peach", "indie", "warm", "friendly"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "raw-grid",
+      "source": "./templates/raw-grid",
+      "description": "Neo-brutalism with thick borders and offset shadows. Pink/sage/ink palette.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["brutalism", "raw", "grid", "offset", "bold"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "retro-windows",
+      "source": "./templates/retro-windows",
+      "description": "Windows 95 style. MS Sans Serif. Pixel nostalgia. Gray title bars.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["windows", "retro", "pixel", "nostalgia", "95"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "retro-zine",
+      "source": "./templates/retro-zine",
+      "description": "Rice paper + green. RISO print style. Underground magazine aesthetic.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["zine", "RISO", "underground", "magazine", "green"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "scatterbrain",
+      "source": "./templates/scatterbrain",
+      "description": "Sticky note style. Pastel notes. Handwriting. Creative whiteboard.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["sticky-note", "handwriting", "creative", "brainstorm", "pastel"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "signal",
+      "source": "./templates/signal",
+      "description": "Deep navy, bone paper + matte gold accents. Institutional authority. Bilingual EN/CN.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["navy", "gold", "institutional", "authority", "bilingual"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "studio",
+      "source": "./templates/studio",
+      "description": "Black canvas, electric yellow type. High-voltage design studio. Dark mode. Bilingual EN/CN.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["studio", "dark", "yellow", "design", "bilingual"],
+      "category": "presentation",
+      "strict": false
+    },
+    {
+      "name": "biennale-yellow",
+      "source": "./templates/biennale-yellow",
+      "description": "Sun yellow, warm parchment, deep indigo serif. Biennale poster style.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["biennale", "yellow", "poster", "editorial", "warm"],
+      "category": "presentation",
+      "strict": false
+    }
+  ]
+}
